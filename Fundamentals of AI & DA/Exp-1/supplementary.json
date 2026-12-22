@@ -1,0 +1,28 @@
+
+[
+    {
+        "id": 1,
+        "email": "aarav@gmail.com",
+        "city": "Hyderabad"
+    },
+    {
+        "id": 2,
+        "email": "priya@gmail.com",
+        "city": "Chennai"
+    },
+    {
+        "id": 3,
+        "email": "rahul@gmail.com",
+        "city": "Bangalore"
+    },
+    {
+        "id": 4,
+        "email": "sneha@gmail.com",
+        "city": "Mumbai"
+    },
+    {
+        "id": 5,
+        "email": "karan@gmail.com",
+        "city": "Delhi"
+    }
+]

@@ -1,0 +1,154 @@
+[
+    {
+        "id": 1,
+        "name": "Aarav Sharma",
+        "marks": {
+            "math": 85,
+            "science": 90,
+            "english": 78,
+            "chemistry": 90
+        },
+        "total": 343,
+        "percentage": 85.75,
+        "grade": "A",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Sincere@april.biz",
+            "city": "Gwenborough",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 2,
+        "name": "Priya Nair",
+        "marks": {
+            "math": 72,
+            "science": 88,
+            "english": 91,
+            "chemistry": 89
+        },
+        "total": 340,
+        "percentage": 85.0,
+        "grade": "A",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Shanna@melissa.tv",
+            "city": "Wisokyburgh",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 3,
+        "name": "Rahul Verma",
+        "marks": {
+            "math": 55,
+            "science": 63,
+            "english": 70,
+            "chemistry": 88
+        },
+        "total": 276,
+        "percentage": 69.0,
+        "grade": "C",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Nathan@yesenia.net",
+            "city": "McKenziehaven",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 4,
+        "name": "Sneha Iyer",
+        "marks": {
+            "math": 92,
+            "science": 95,
+            "english": 89,
+            "chemistry": 95
+        },
+        "total": 371,
+        "percentage": 92.75,
+        "grade": "A+",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Julianne.OConner@kory.org",
+            "city": "South Elvis",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 5,
+        "name": "Karan",
+        "marks": {
+            "math": 40,
+            "science": 49,
+            "english": 58,
+            "chemistry": 93
+        },
+        "total": 240,
+        "percentage": 60.0,
+        "grade": "C",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Lucio_Hettinger@annie.ca",
+            "city": "Roscoeview",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 6,
+        "name": "Rahul",
+        "marks": {
+            "math": 55,
+            "science": 63,
+            "english": 70,
+            "chemistry": 88
+        },
+        "total": 276,
+        "percentage": 69.0,
+        "grade": "C",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Karley_Dach@jasper.info",
+            "city": "South Christy",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 7,
+        "name": "virat kohli",
+        "marks": {
+            "math": 92,
+            "science": 95,
+            "english": 89,
+            "chemistry": 95
+        },
+        "total": 371,
+        "percentage": 92.75,
+        "grade": "A+",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Telly.Hoeger@billy.biz",
+            "city": "Howemouth",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 8,
+        "name": "rohit sharma",
+        "marks": {
+            "math": 40,
+            "science": 49,
+            "english": 58,
+            "chemistry": 93
+        },
+        "total": 240,
+        "percentage": 60.0,
+        "grade": "C",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Sherwood@rosamond.me",
+            "city": "Aliyaview",
+            "data_source": "API"
+        }
+    }
+]
